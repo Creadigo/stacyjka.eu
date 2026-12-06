@@ -74,8 +74,8 @@ function toVars(t) { return Object.keys(t).map(function (k) { return '--' + k + 
   var saved = {};
   try { saved = JSON.parse(window.localStorage.getItem(STORE) || 'null') || {}; } catch (e) { saved = {}; }
   var state = {
-    style: PAL[saved.style] ? saved.style : 'classic',
-    pal: Object.assign({ classic: 0, glass: 0, genz: 0 }, saved.pal || {}),
+    style: PAL[saved.style] ? saved.style : 'genz',
+    pal: Object.assign({ classic: 0, glass: 0, genz: 4 }, saved.pal || {}),
     mode: MODES.indexOf(saved.mode) >= 0 ? saved.mode : 'system',
     paletteOpen: false
   };

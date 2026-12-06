@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stacyjka – przegląd, OC, olej i opony w jednej aplikacji</title>
+<meta name="description" content="Stacyjka przypomni o przeglądzie, OC, oleju i oponach i podpowie, na co uważać w Twoim modelu. Bez konta – dane zostają w telefonie.">
+<link rel="canonical" href="https://stacyjka.eu/">
+<meta name="theme-color" content="#F4F4F2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Stacyjka">
+<meta property="og:title" content="Stacyjka – przegląd, OC, olej i opony w jednej aplikacji">
+<meta property="og:description" content="Stacyjka przypomni o przeglądzie, OC, oleju i oponach i podpowie, na co uważać w Twoim modelu. Bez konta – dane zostają w telefonie.">
+<meta property="og:url" content="https://stacyjka.eu/">
+<meta property="og:image" content="https://stacyjka.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div id="app" style="--lt: #111312; --lm: #FFFFFF; --bg: #F4F4F2; --surface: #FFFFFF; --surface2: #EEEEEB; --line: #E3E3DF; --ink: #141414; --muted: #6A6A66; --nav: rgba(20,20,20,.94); --navOff: #B4B4AF; --btn: #141414; --btnInk: #FFFFFF; --danger: #C7262E; --dangerSoft: #FDE8E9; --dangerInk: #9B1C22; --ok: #1F9D63; --okSoft: #E3F4EA; --okInk: #167A4A; --accent: #F5C518; --onAccent: #141414; --accent2: #F5C518; --onAccent2: #141414; --accentSoft: rgba(245,197,24,0.24); --selBg: #F5C518; --selFg: #141414; --fh: &#x27;Mozilla Headline&#x27;,&#x27;Plus Jakarta Sans&#x27;,system-ui,sans-serif; --ft: &#x27;Plus Jakarta Sans&#x27;,system-ui,sans-serif; --hw: 500; --tr: -0.01em; --hc: none; --rl: 28px; --rm: 22px; --rs: 14px; --isw: 1.75; --blur: none; --g1: transparent; --g2: transparent; --g3: transparent; --gop: 0; --sh: 0 1px 2px rgba(0,0,0,.04), 0 10px 30px rgba(0,0,0,.05); --t1: #F5C518; --t2: #F59E0B; --t3: #3B82F6; --t4: #E2383E; --t5: #8B5CF6; --t6: #23A86E; --tintAmt: 12%; --tintAmt2: 6%; --lineAmt: 14%; --edgeAmt: 0%; --shAmt: 26%; --cardTop: #FFFFFF; --cardBase: #FFFFFF; --hl: rgba(255,255,255,.95); --gridc: rgba(20,20,20,.045); --secGlow: rgba(245,197,24,0.12); --gtEnd: color-mix(in srgb, #141414 72%, #F5C518); --ctaGlow: rgba(0,0,0,.35); --endAmt: 28%; --haloAmt: 38%; --pageInk: #141414; --pageBg: #F4F4F2; --pageLine: #E3E3DF; --pageFt: &#x27;Plus Jakarta Sans&#x27;,system-ui,sans-serif;">
+<div class="lp" id="lp" data-style="classic" data-travel style="background: var(--bg); color: var(--ink); font-family: var(--ft); font-size: 16px; line-height: 1.55; transition: background-color .35s ease, color .35s ease">
+
+<div class="only-glass">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; opacity: var(--gop)">
+<div style="position: absolute; width: 720px; height: 720px; border-radius: 50%; background: var(--g1); filter: blur(110px); top: -220px; left: -160px"></div>
+<div style="position: absolute; width: 640px; height: 640px; border-radius: 50%; background: var(--g2); filter: blur(120px); top: 380px; right: -220px"></div>
+<div style="position: absolute; width: 700px; height: 700px; border-radius: 50%; background: var(--g3); filter: blur(120px); top: 1900px; left: 10%"></div>
+<div style="position: absolute; width: 620px; height: 620px; border-radius: 50%; background: var(--g2); filter: blur(120px); top: 3400px; right: -120px"></div>
+</div>
+</div>
+
+<!-- Top bar -->
+<header class="topbar" data-rv="head" style="padding: 14px 20px">
+<div class="wrap rv" style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" data-go="top" aria-label="Stacyjka – strona główna" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
+<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" style="flex: none; border-radius: 9px; box-shadow: 0 6px 16px -8px rgba(0,0,0,.45)"><defs><linearGradient id="ibh" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#141416"></stop><stop offset="1" stop-color="#030304"></stop></linearGradient><linearGradient id="imh" x1="0" y1="11" x2="0" y2="47" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#DCDDE2"></stop></linearGradient><clipPath id="ich"><rect width="64" height="64" rx="14.3"></rect></clipPath></defs><g clip-path="url(#ich)"><rect width="64" height="64" fill="url(#ibh)"></rect></g><g transform="translate(32 32) scale(1.1375) translate(-32 -32)"><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: url(#imh); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: url(#imh); stroke-width: 11; stroke-linecap: round"></path></g></svg>
+<span style="font-family: 'Unbounded', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.02em">stacyjka</span>
+</a>
+<nav class="navlinks" aria-label="Sekcje" style="gap: 28px; font-weight: 600; font-size: 15px">
+<a href="#funkcje" data-go="funkcje" style="text-decoration: none">Funkcje</a>
+<a href="#style" data-go="style" style="text-decoration: none">Style</a>
+<a href="#prywatnosc" data-go="prywatnosc" style="text-decoration: none">Prywatność</a>
+<a href="#faq" data-go="faq" style="text-decoration: none">Pytania</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px">
+<span class="hcta"><svg class="short" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"></rect><path d="M12 6.5v5l3 2"></path></svg><span class="long" style="width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .7"></span><span class="short">Wkrótce</span><span class="long">Wkrótce w App Store</span></span>
+<button type="button" class="burger" data-menu-open aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></button>
+</div>
+</div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="sec fx grid" data-rv="top" style="--gx: 70%; --gy: 10%; padding-top: 24px">
+<div class="only-genz">
+<svg aria-hidden="true" viewBox="0 0 1440 700" preserveAspectRatio="none" style="position: absolute; left: 0; top: -20px; width: 100%; height: 700px; z-index: 0; pointer-events: none"><path d="M-40 520 C 180 380, 320 640, 560 470 S 900 160, 1080 330 S 1340 560, 1500 300" style="fill: none; stroke: var(--accent); stroke-width: 3; opacity: .55"></path><path d="M-40 580 C 220 430, 380 690, 620 520 S 960 220, 1120 390 S 1360 600, 1500 360" style="fill: none; stroke: var(--accent2); stroke-width: 3; opacity: .55"></path></svg>
+</div>
+<div class="wrap hero">
+<div style="display: flex; flex-direction: column; gap: 26px; align-items: flex-start">
+<span class="chip rv" style="--i: 0"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ok)"></span>Aplikacja na iPhone’a · za darmo</span>
+<h1 class="h gt rv" style="--i: 1; font-size: clamp(40px, 5.2cqi, 74px); line-height: 1.12">Przegląd, OC, olej, opony. <span style="background: var(--accent); color: var(--onAccent); padding: .02em .14em .06em; border-radius: .16em; -webkit-box-decoration-break: clone; box-decoration-break: clone">Stacyjka pamięta</span> za Ciebie.</h1>
+<p class="muted rv" style="--i: 2; margin: 0; font-size: clamp(17px, 1.5cqi, 20px); max-width: 540px">Przypomni o przeglądzie i końcu ubezpieczenia, podpowie, kiedy wymienić olej i opony, i ostrzeże przed typowymi usterkami Twojego modelu. Bez konta – wszystko zostaje w telefonie.</p>
+<div class="rv" style="--i: 3; display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<p class="cta" style="margin: 0; cursor: default"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"></rect><path d="M12 6.5v5l3 2"></path></svg><span><small>Wkrótce w</small>App Store</span></p>
+<span class="muted" style="font-size: 14px">Android – wkrótce</span>
+</div>
+<ul class="rv" style="--i: 4; list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14.5px; font-weight: 600">
+<li style="display: flex; align-items: center; gap: 8px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: none; stroke: var(--ok); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Bez zakładania konta</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: none; stroke: var(--ok); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Dane tylko w telefonie</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: none; stroke: var(--ok); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Działa bez internetu</li>
+</ul>
+</div>
+<div class="stage">
+<div class="halo" aria-hidden="true"></div>
+<div class="back" style="position: absolute; left: 2%; top: 70px; transform: rotate(-7deg) scale(.9); opacity: .96"><div class="rv" style="--i: 5">
+<div class="ph" role="img" aria-label="Ekran Terminy w aplikacji Stacyjka" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+<div aria-hidden="true" style="position: absolute; inset: 0; opacity: var(--gop, 0); pointer-events: none">
+<div style="position: absolute; width: 260px; height: 260px; border-radius: 50%; background: var(--g1, transparent); filter: blur(50px); top: -60px; left: -80px"></div>
+<div style="position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--g2, transparent); filter: blur(55px); bottom: 40px; right: -90px"></div>
+</div>
+
+
+
+
+
+<div style="position: relative; padding: 46px 14px 0; display: flex; flex-direction: column; gap: 8px">
+<h4 class="hd" style="font-size: 30px">Terminy</h4>
+<div style="font-size: 11px; color: var(--muted, #6A6A66); margin-bottom: 4px">Volkswagen Passat</div>
+<div style="font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #6A6A66)">Pilne</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 11px; border-radius: var(--rm, 22px); background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF)"><span style="width: 32px; height: 32px; border-radius: 11px; background: var(--dangerSoft, #FDE8E9); color: var(--dangerInk, #9B1C22); display: flex; align-items: center; justify-content: center; flex: none"><svg viewBox="0 0 24 24" width="17" height="17" class="ic" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span><div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 12.5px">Przegląd techniczny</div><div style="font-size: 10.5px; color: var(--muted, #6A6A66)">za 12 dni · 10.12.2026</div></div></div>
+<div style="font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #6A6A66); margin-top: 4px">Wkrótce</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 11px; border-radius: var(--rm, 22px); background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF)"><span style="width: 32px; height: 32px; border-radius: 11px; background: var(--accentSoft, rgba(245,197,24,.24)); display: flex; align-items: center; justify-content: center; flex: none"><svg viewBox="0 0 24 24" width="17" height="17" class="ic" aria-hidden="true"><path d="M12 3.5c3 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6 5.5-10z"></path></svg></span><div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 12.5px">Wymiana oleju</div><div style="font-size: 10.5px; color: var(--muted, #6A6A66)">za 1 800 km</div></div><span style="padding: 5px 9px; border-radius: 999px; background: var(--accent, #F5C518); color: var(--onAccent, #141414); font-size: 9.5px; font-weight: 800">Wymieniony</span></div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 11px; border-radius: var(--rm, 22px); background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF)"><span style="width: 32px; height: 32px; border-radius: 11px; background: var(--accentSoft, rgba(245,197,24,.24)); display: flex; align-items: center; justify-content: center; flex: none"><svg viewBox="0 0 24 24" width="17" height="17" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="3.5"></circle></svg></span><div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 12.5px">Opony zimowe</div><div style="font-size: 10.5px; color: var(--muted, #6A6A66)">średnio poniżej 7°C</div></div></div>
+<div style="font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #6A6A66); margin-top: 4px">W porządku</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 11px; border-radius: var(--rm, 22px); background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF)"><span style="width: 32px; height: 32px; border-radius: 11px; background: var(--okSoft, #E3F4EA); color: var(--okInk, #167A4A); display: flex; align-items: center; justify-content: center; flex: none"><svg viewBox="0 0 24 24" width="17" height="17" class="ic" aria-hidden="true"><path d="M12 3.5l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9v-5z"></path></svg></span><div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 12.5px">Ubezpieczenie OC</div><div style="font-size: 10.5px; color: var(--muted, #6A6A66)">do 14.08.2027</div></div></div>
+</div>
+
+
+
+
+
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--nav, #141414); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px)">
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: transparent; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--selBg, #F5C518); color: var(--selFg, #141414)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"></path></svg></span>
+</div>
+
+</div>
+</div>
+</div></div>
+<div class="rv" style="--i: 3; position: relative"><div style="transform: translateX(var(--shift, 0)); filter: drop-shadow(0 30px 50px rgba(0,0,0,.25))">
+<div class="ph" role="img" aria-label="Ekran Garaż w aplikacji Stacyjka" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+<div aria-hidden="true" style="position: absolute; inset: 0; opacity: var(--gop, 0); pointer-events: none">
+<div style="position: absolute; width: 260px; height: 260px; border-radius: 50%; background: var(--g1, transparent); filter: blur(50px); top: -60px; left: -80px"></div>
+<div style="position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--g2, transparent); filter: blur(55px); bottom: 40px; right: -90px"></div>
+</div>
+
+
+
+<div style="position: relative; padding: 44px 14px 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect x="5" y="5" width="54" height="54" rx="16" style="fill: var(--lt, #111312)"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: var(--lm, #fff); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: var(--lm, #fff); stroke-width: 11; stroke-linecap: round"></path></svg>
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 6px 11px; border-radius: 999px; background: var(--accent2, #F5C518); color: var(--onAccent2, #141414); font-size: 11px; font-weight: 700"><svg viewBox="0 0 24 24" width="12" height="12" class="ic" aria-hidden="true" style="stroke-width: 2.4"><path d="M12 5v14M5 12h14"></path></svg>Dodaj</span>
+</div>
+<h4 class="hd" style="font-size: 30px">Garaż</h4>
+<div style="border-radius: var(--rl, 28px); overflow: hidden; background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF); -webkit-backdrop-filter: var(--blur, none); backdrop-filter: var(--blur, none)">
+<div style="position: relative; height: 236px">
+<img loading="lazy" decoding="async" width="675" height="560" src="assets/img/auta/passat.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.72) 100%)"></div>
+<span style="position: absolute; top: 10px; right: 10px; display: flex; align-items: stretch; border-radius: 5px; overflow: hidden; background: #fff; color: #111; font-size: 10px; font-weight: 800; letter-spacing: .06em; border: 1px solid #111"><span style="background: #1E40C8; width: 8px"></span><span style="padding: 2px 6px">S7 ACYJK</span></span>
+<div style="position: absolute; left: 14px; right: 14px; bottom: 12px; color: #fff"><div class="hd" style="font-size: 19px; text-transform: none">Volkswagen Passat</div><div style="font-size: 11px; opacity: .82">B8 · 2.0 TDI · DSG · 2019</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 12px 8px">
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">148 200</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">km przebiegu</div></div>
+<div style="text-align: center; border-left: 1px solid var(--line, #E3E3DF); border-right: 1px solid var(--line, #E3E3DF)"><div style="font-weight: 800; font-size: 13px; color: var(--danger, #C7262E)">12 dni</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do przeglądu</div></div>
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">1 800 km</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do oleju</div></div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--nav, #141414); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px)">
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--selBg, #F5C518); color: var(--selFg, #141414)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: transparent; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"></path></svg></span>
+</div>
+
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<!-- Numbers -->
+<section class="sec" data-rv="liczby" style="padding-top: 0; padding-bottom: 0">
+<div class="wrap stats">
+<div class="card glow stat rv" style="--i: 0; --tint: var(--t1)"><span class="h num gt" aria-hidden="true" style="--to: 115"></span><span class="sr">115</span><span class="muted" style="font-size: 15px">popularnych modeli w bazie, od rocznika 2005</span></div>
+<div class="card glow stat rv" style="--i: 1; --tint: var(--t3)"><span class="h num gt" aria-hidden="true" style="--to: 1541"></span><span class="sr">1541</span><span class="muted" style="font-size: 15px">opisanych usterek, każda ze źródłem</span></div>
+<div class="card glow stat rv" style="--i: 2; --tint: var(--t5)"><span class="h num gt" aria-hidden="true" style="--to: 186"></span><span class="sr">186</span><span class="muted" style="font-size: 15px">akcji serwisowych do sprawdzenia w ASO</span></div>
+<div class="card glow stat rv" style="--i: 3; --tint: var(--t6)"><span class="h num gt" aria-hidden="true" style="--to: 0"></span><span class="sr">0</span><span class="muted" style="font-size: 15px">kont, maili i haseł – dane zostają w telefonie</span></div>
+</div>
+</section>
+
+<!-- Features -->
+<section id="funkcje" class="sec fx" data-rv="funkcje" style="--gx: 10%; --gy: 20%">
+<div class="wrap">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 44px">
+<span class="muted rv" style="--i: 0; font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase">Funkcje</span>
+<h2 class="h gt rv" style="--i: 1; font-size: clamp(34px, 4.4cqi, 60px)">Wszystko, o czym łatwo zapomnieć</h2>
+<p class="muted rv" style="--i: 2; margin: 0; font-size: 18px">Jedno miejsce na terminy i kontrolę auta. Każda pozycja ma swój kolor: pilne, wkrótce albo w porządku.</p>
+</div>
+<div class="feat">
+
+<article class="card glow s4 rv" style="--tint: var(--t1); --i: 3; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; gap: 16px; align-items: flex-start">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></div>
+<div><h3 class="h" style="font-size: 26px; margin-bottom: 6px">Przegląd i OC</h3><p class="muted" style="margin: 0">Wpisujesz datę raz. Stacyjka przypomni 30 dni, 7 dni i w dniu terminu, a po wszystkim zaznaczysz „Zrobiony” albo „Opłacone”.</p></div>
+</div>
+<div style="display: grid; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--rm); background: var(--surface2)"><div style="flex: 1; min-width: 0"><div style="font-weight: 700">Przegląd techniczny</div><div class="muted" style="font-size: 14px">za 12 dni · 10.12.2026</div></div><span style="padding: 6px 12px; border-radius: 999px; background: var(--dangerSoft); color: var(--dangerInk); font-weight: 700; font-size: 13px">Pilne</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--rm); background: var(--surface2)"><div style="flex: 1; min-width: 0"><div style="font-weight: 700">Ubezpieczenie OC</div><div class="muted" style="font-size: 14px">do 14.08.2027</div></div><span style="padding: 6px 12px; border-radius: 999px; background: var(--okSoft); color: var(--okInk); font-weight: 700; font-size: 13px">W porządku</span></div>
+</div>
+</article>
+
+<article class="card glow s2 rv" style="--tint: var(--t2); --i: 4; display: flex; flex-direction: column; gap: 18px">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6 5.5-10z"></path></svg></div>
+<div><h3 class="h" style="font-size: 24px; margin-bottom: 6px">Wymiana oleju</h3><p class="muted" style="margin: 0">Licznik kilometrów do kolejnej wymiany, z Twoim interwałem.</p></div>
+<div style="margin-top: auto"><div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 8px"><span>Zostało 1 800 km</span><span class="muted">z 15 000</span></div><div style="height: 10px; border-radius: 99px; background: var(--surface2); overflow: hidden"><div style="width: 88%; height: 100%; border-radius: 99px; background: linear-gradient(90deg, color-mix(in srgb, var(--tint) 45%, transparent), var(--tint)); box-shadow: 0 0 18px color-mix(in srgb, var(--tint) 60%, transparent)"></div></div></div>
+</article>
+
+<article class="card glow s2 rv" style="--tint: var(--t3); --i: 5; display: flex; flex-direction: column; gap: 18px">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 3.5v5M12 15.5v5M3.5 12h5M15.5 12h5"></path></svg></div>
+<div><h3 class="h" style="font-size: 24px; margin-bottom: 6px">Opony na sezon</h3><p class="muted" style="margin: 0">Przypomnienie w październiku i kwietniu, z podpowiedzią o temperaturach. Masz wielosezonowe? Tylko kontrola bieżnika.</p></div>
+<span class="chip" style="align-self: flex-start; margin-top: auto">Czas na zimowe · poniżej 7°C</span>
+</article>
+
+<article class="card glow s2 rv" style="--tint: var(--t4); --i: 6; display: flex; flex-direction: column; gap: 18px">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8.5 15h-17z"></path><path d="M12 10v4M12 16.8v.2"></path></svg></div>
+<div><h3 class="h" style="font-size: 24px; margin-bottom: 6px">Znane usterki modelu</h3><p class="muted" style="margin: 0">Podpowiedzi dla Twojego auta i silnika – na co zwracać uwagę, zanim zrobi się drogo.</p></div>
+<div style="margin-top: auto; padding: 14px 16px; border-radius: var(--rm); background: var(--surface2); font-size: 14px"><strong>DS 7 Crossback:</strong> tylne lampy mogą przemakać – zaglądaj do nich co 3 miesiące.</div>
+</article>
+
+<article class="card glow s2 rv" style="--tint: var(--t5); --i: 7; display: flex; flex-direction: column; gap: 18px">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"></path><path d="M10 20.5a2 2 0 0 0 4 0"></path></svg></div>
+<div><h3 class="h" style="font-size: 24px; margin-bottom: 6px">Powiadomienia</h3><p class="muted" style="margin: 0">Przychodzą na czas, także na ekranie blokady.</p></div>
+<div style="margin-top: auto; display: flex; gap: 12px; padding: 12px 14px; border-radius: 20px; background: var(--surface2)">
+<svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true" style="flex: none"><defs><linearGradient id="ibn" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#141416"></stop><stop offset="1" stop-color="#030304"></stop></linearGradient><linearGradient id="imn" x1="0" y1="11" x2="0" y2="47" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#DCDDE2"></stop></linearGradient><clipPath id="icn"><rect width="64" height="64" rx="14.3"></rect></clipPath></defs><g clip-path="url(#icn)"><rect width="64" height="64" fill="url(#ibn)"></rect></g><g transform="translate(32 32) scale(1.1375) translate(-32 -32)"><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: url(#imn); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: url(#imn); stroke-width: 11; stroke-linecap: round"></path></g></svg>
+<div style="font-size: 13.5px; line-height: 1.35"><div style="display: flex; justify-content: space-between; gap: 8px"><strong>Przegląd za 7 dni</strong><span class="muted">teraz</span></div><span class="muted">Volkswagen Passat – termin 10.12.2026.</span></div>
+</div>
+</article>
+
+<article class="card glow s2 rv" style="--tint: var(--t6); --i: 8; display: flex; flex-direction: column; gap: 18px">
+<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg></div>
+<div><h3 class="h" style="font-size: 24px; margin-bottom: 6px">Najbliższa stacja</h3><p class="muted" style="margin: 0">Jednym dotknięciem znajdziesz stację kontroli, wulkanizację albo serwis – w Mapach Apple, Google Maps lub Waze.</p></div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- Styles showcase -->
+<section id="style" class="sec fx grid" data-rv="style" style="--gx: 50%; --gy: 0%">
+<div class="wrap">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px; margin: 0 auto 40px; text-align: center; align-items: center">
+<span class="muted rv" style="--i: 0; font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase">Wygląd</span>
+<h2 class="h gt rv" style="--i: 1; font-size: clamp(34px, 4.4cqi, 60px)">Wygląda tak, jak lubisz</h2>
+<p class="muted rv" style="--i: 2; margin: 0; font-size: 18px">Trzy style, po siedem kolorów w każdym, tryb jasny i ciemny. Wypróbuj tutaj – przełącznik na dole zmienia całą stronę.</p>
+</div>
+<div class="styles">
+<div class="rv sc-item" data-showcase="classic" data-i="3" style="--i: 3">
+<div class="sc-ring">
+<div class="ph" role="img" aria-label="Ekran Garaż w aplikacji Stacyjka" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+<div aria-hidden="true" style="position: absolute; inset: 0; opacity: var(--gop, 0); pointer-events: none">
+<div style="position: absolute; width: 260px; height: 260px; border-radius: 50%; background: var(--g1, transparent); filter: blur(50px); top: -60px; left: -80px"></div>
+<div style="position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--g2, transparent); filter: blur(55px); bottom: 40px; right: -90px"></div>
+</div>
+
+
+
+<div style="position: relative; padding: 44px 14px 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect x="5" y="5" width="54" height="54" rx="16" style="fill: var(--lt, #111312)"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: var(--lm, #fff); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: var(--lm, #fff); stroke-width: 11; stroke-linecap: round"></path></svg>
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 6px 11px; border-radius: 999px; background: var(--accent2, #F5C518); color: var(--onAccent2, #141414); font-size: 11px; font-weight: 700"><svg viewBox="0 0 24 24" width="12" height="12" class="ic" aria-hidden="true" style="stroke-width: 2.4"><path d="M12 5v14M5 12h14"></path></svg>Dodaj</span>
+</div>
+<h4 class="hd" style="font-size: 30px">Garaż</h4>
+<div style="border-radius: var(--rl, 28px); overflow: hidden; background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF); -webkit-backdrop-filter: var(--blur, none); backdrop-filter: var(--blur, none)">
+<div style="position: relative; height: 236px">
+<img loading="lazy" decoding="async" width="675" height="560" src="assets/img/auta/audi.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.72) 100%)"></div>
+<span style="position: absolute; top: 10px; right: 10px; display: flex; align-items: stretch; border-radius: 5px; overflow: hidden; background: #fff; color: #111; font-size: 10px; font-weight: 800; letter-spacing: .06em; border: 1px solid #111"><span style="background: #1E40C8; width: 8px"></span><span style="padding: 2px 6px">S7 ACYJK</span></span>
+<div style="position: absolute; left: 14px; right: 14px; bottom: 12px; color: #fff"><div class="hd" style="font-size: 19px; text-transform: none">Audi A3 Sportback</div><div style="font-size: 11px; opacity: .82">8P · 1.4 TFSI · 2010</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 12px 8px">
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">148 200</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">km przebiegu</div></div>
+<div style="text-align: center; border-left: 1px solid var(--line, #E3E3DF); border-right: 1px solid var(--line, #E3E3DF)"><div style="font-weight: 800; font-size: 13px; color: var(--danger, #C7262E)">12 dni</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do przeglądu</div></div>
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">1 800 km</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do oleju</div></div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--nav, #141414); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px)">
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--selBg, #F5C518); color: var(--selFg, #141414)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: transparent; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"></path></svg></span>
+</div>
+
+</div>
+</div>
+</div>
+<div class="sc-txt"><div class="h" style="font-size: 24px">Klasyczny</div><div style="font-size: 14.5px; opacity: .7; font-family: var(--pageFt)">Spokojny i czytelny, na co dzień.</div></div>
+<button type="button" class="sc-btn" aria-pressed="false">Wybierz ten styl</button>
+</div>
+<div class="rv sc-item" data-showcase="glass" data-i="4" style="--i: 4">
+<div class="sc-ring">
+<div class="ph" role="img" aria-label="Ekran Garaż w aplikacji Stacyjka" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+<div aria-hidden="true" style="position: absolute; inset: 0; opacity: var(--gop, 0); pointer-events: none">
+<div style="position: absolute; width: 260px; height: 260px; border-radius: 50%; background: var(--g1, transparent); filter: blur(50px); top: -60px; left: -80px"></div>
+<div style="position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--g2, transparent); filter: blur(55px); bottom: 40px; right: -90px"></div>
+</div>
+
+
+
+<div style="position: relative; padding: 44px 14px 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect x="5" y="5" width="54" height="54" rx="16" style="fill: var(--lt, #111312)"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: var(--lm, #fff); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: var(--lm, #fff); stroke-width: 11; stroke-linecap: round"></path></svg>
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 6px 11px; border-radius: 999px; background: var(--accent2, #F5C518); color: var(--onAccent2, #141414); font-size: 11px; font-weight: 700"><svg viewBox="0 0 24 24" width="12" height="12" class="ic" aria-hidden="true" style="stroke-width: 2.4"><path d="M12 5v14M5 12h14"></path></svg>Dodaj</span>
+</div>
+<h4 class="hd" style="font-size: 30px">Garaż</h4>
+<div style="border-radius: var(--rl, 28px); overflow: hidden; background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF); -webkit-backdrop-filter: var(--blur, none); backdrop-filter: var(--blur, none)">
+<div style="position: relative; height: 236px">
+<img loading="lazy" decoding="async" width="675" height="560" src="assets/img/auta/audi.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.72) 100%)"></div>
+<span style="position: absolute; top: 10px; right: 10px; display: flex; align-items: stretch; border-radius: 5px; overflow: hidden; background: #fff; color: #111; font-size: 10px; font-weight: 800; letter-spacing: .06em; border: 1px solid #111"><span style="background: #1E40C8; width: 8px"></span><span style="padding: 2px 6px">S7 ACYJK</span></span>
+<div style="position: absolute; left: 14px; right: 14px; bottom: 12px; color: #fff"><div class="hd" style="font-size: 19px; text-transform: none">Audi A3 Sportback</div><div style="font-size: 11px; opacity: .82">8P · 1.4 TFSI · 2010</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 12px 8px">
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">148 200</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">km przebiegu</div></div>
+<div style="text-align: center; border-left: 1px solid var(--line, #E3E3DF); border-right: 1px solid var(--line, #E3E3DF)"><div style="font-weight: 800; font-size: 13px; color: var(--danger, #C7262E)">12 dni</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do przeglądu</div></div>
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">1 800 km</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do oleju</div></div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--nav, #141414); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px)">
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--selBg, #F5C518); color: var(--selFg, #141414)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: transparent; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"></path></svg></span>
+</div>
+
+</div>
+</div>
+</div>
+<div class="sc-txt"><div class="h" style="font-size: 24px">Glass</div><div style="font-size: 14.5px; opacity: .7; font-family: var(--pageFt)">Szkło, rozmycie i stonowane kolory.</div></div>
+<button type="button" class="sc-btn" aria-pressed="false">Wybierz ten styl</button>
+</div>
+<div class="rv sc-item" data-showcase="genz" data-i="5" style="--i: 5">
+<div class="sc-ring">
+<div class="ph" role="img" aria-label="Ekran Garaż w aplikacji Stacyjka" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+<div aria-hidden="true" style="position: absolute; inset: 0; opacity: var(--gop, 0); pointer-events: none">
+<div style="position: absolute; width: 260px; height: 260px; border-radius: 50%; background: var(--g1, transparent); filter: blur(50px); top: -60px; left: -80px"></div>
+<div style="position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--g2, transparent); filter: blur(55px); bottom: 40px; right: -90px"></div>
+</div>
+
+
+
+<div style="position: relative; padding: 44px 14px 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect x="5" y="5" width="54" height="54" rx="16" style="fill: var(--lt, #111312)"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: var(--lm, #fff); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: var(--lm, #fff); stroke-width: 11; stroke-linecap: round"></path></svg>
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 6px 11px; border-radius: 999px; background: var(--accent2, #F5C518); color: var(--onAccent2, #141414); font-size: 11px; font-weight: 700"><svg viewBox="0 0 24 24" width="12" height="12" class="ic" aria-hidden="true" style="stroke-width: 2.4"><path d="M12 5v14M5 12h14"></path></svg>Dodaj</span>
+</div>
+<h4 class="hd" style="font-size: 30px">Garaż</h4>
+<div style="border-radius: var(--rl, 28px); overflow: hidden; background: var(--surface, #fff); border: 1px solid var(--line, #E3E3DF); -webkit-backdrop-filter: var(--blur, none); backdrop-filter: var(--blur, none)">
+<div style="position: relative; height: 236px">
+<img loading="lazy" decoding="async" width="675" height="560" src="assets/img/auta/audi.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.72) 100%)"></div>
+<span style="position: absolute; top: 10px; right: 10px; display: flex; align-items: stretch; border-radius: 5px; overflow: hidden; background: #fff; color: #111; font-size: 10px; font-weight: 800; letter-spacing: .06em; border: 1px solid #111"><span style="background: #1E40C8; width: 8px"></span><span style="padding: 2px 6px">S7 ACYJK</span></span>
+<div style="position: absolute; left: 14px; right: 14px; bottom: 12px; color: #fff"><div class="hd" style="font-size: 19px; text-transform: none">Audi A3 Sportback</div><div style="font-size: 11px; opacity: .82">8P · 1.4 TFSI · 2010</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 12px 8px">
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">148 200</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">km przebiegu</div></div>
+<div style="text-align: center; border-left: 1px solid var(--line, #E3E3DF); border-right: 1px solid var(--line, #E3E3DF)"><div style="font-weight: 800; font-size: 13px; color: var(--danger, #C7262E)">12 dni</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do przeglądu</div></div>
+<div style="text-align: center"><div style="font-weight: 800; font-size: 13px">1 800 km</div><div style="font-size: 10px; color: var(--muted, #6A6A66)">do oleju</div></div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--nav, #141414); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px)">
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--selBg, #F5C518); color: var(--selFg, #141414)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: transparent; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></span>
+<span style="width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--navOff, #9E9E99)"><svg viewBox="0 0 24 24" width="19" height="19" class="ic"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"></path></svg></span>
+</div>
+
+</div>
+</div>
+</div>
+<div class="sc-txt"><div class="h" style="font-size: 24px">Turbo</div><div style="font-size: 14.5px; opacity: .7; font-family: var(--pageFt)">Duże litery i mocne kolory.</div></div>
+<button type="button" class="sc-btn" aria-pressed="false">Wybierz ten styl</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- How it works -->
+<section id="jak" class="sec fx" data-rv="jak" style="--gx: 85%; --gy: 40%">
+<div class="wrap steps">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span class="muted rv" style="--i: 0; font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase">Jak to działa</span>
+<h2 class="h gt rv" style="--i: 1; font-size: clamp(34px, 4.4cqi, 60px)">Trzy kroki i gotowe</h2>
+</div>
+<ol class="steplist" style="list-style: none; margin: 0; padding: 0">
+<li class="card glow rv" style="--tint: var(--t1); --i: 2; display: flex; gap: 18px; align-items: flex-start"><span class="h badge" style="flex: none; width: 48px; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 22px">1</span><div><h3 class="h" style="font-size: 22px; margin-bottom: 4px">Dodaj auto</h3><p class="muted" style="margin: 0">Marka, model, rocznik i przebieg. Zdjęcie dodasz z aparatu albo z galerii.</p></div></li>
+<li class="card glow rv" style="--tint: var(--t2); --i: 3; display: flex; gap: 18px; align-items: flex-start"><span class="h badge" style="flex: none; width: 48px; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 22px">2</span><div><h3 class="h" style="font-size: 22px; margin-bottom: 4px">Wpisz terminy</h3><p class="muted" style="margin: 0">Datę przeglądu i końca OC, ostatnią wymianę oleju i opony, które masz założone.</p></div></li>
+<li class="card glow rv" style="--tint: var(--t6); --i: 4; display: flex; gap: 18px; align-items: flex-start"><span class="h badge" style="flex: none; width: 48px; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 22px">3</span><div><h3 class="h" style="font-size: 22px; margin-bottom: 4px">Jedź spokojnie</h3><p class="muted" style="margin: 0">Stacyjka da znać, kiedy coś się zbliża. Zrobione rzeczy odhaczasz jednym dotknięciem.</p></div></li>
+</ol>
+</div>
+<div style="display: flex; justify-content: center">
+<div class="rv" style="--i: 3; position: relative"><div class="halo" aria-hidden="true" style="inset: -6% -20%"></div><div style="position: relative; filter: drop-shadow(0 30px 50px rgba(0,0,0,.25))"><div class="ph" role="img" aria-label="Powiadomienia Stacyjki na ekranie blokady" style="width: 280px; height: 576px; padding: 9px; border-radius: 48px; background: #0B0B0C; box-shadow: inset 0 0 0 1.5px #2A2A2E, inset 0 0 0 4px #0B0B0C, inset 0 0 0 5px #3A3A3F; font-family: var(--ft, 'Plus Jakarta Sans', sans-serif); color: var(--ink, #141414)">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; background: var(--bg, #F4F4F2); transition: background-color .35s ease">
+<div aria-hidden="true" style="position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; border-radius: 20px; background: #000; z-index: 5"></div>
+
+
+
+
+
+
+
+
+<div style="position: absolute; inset: 0">
+<img loading="lazy" decoding="async" width="675" height="560" src="assets/img/auta/octavia.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block; filter: blur(3px) brightness(.62); transform: scale(1.08)">
+</div>
+<div style="position: relative; padding: 58px 12px 0; color: #fff; display: flex; flex-direction: column; align-items: center">
+<div style="font-size: 13px; font-weight: 600; opacity: .9">wtorek, 3 grudnia</div>
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 66px; line-height: 1; letter-spacing: -0.03em; margin-bottom: 150px">9:00</div>
+<div style="width: 100%; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 9px; padding: 11px; border-radius: 20px; background: rgba(245,245,245,.78); color: #111; -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px)">
+<svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex: none"><rect x="0" y="0" width="64" height="64" rx="15" style="fill: #111312"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: #fff; stroke-width: 11; stroke-linecap: round"></path></svg>
+<div style="font-size: 11px; line-height: 1.3; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 6px"><strong>Przegląd za 7 dni</strong><span style="opacity: .55">teraz</span></div><span style="opacity: .75">Volkswagen Passat – termin mija 10.12.2026.</span></div>
+</div>
+<div style="display: flex; gap: 9px; padding: 11px; border-radius: 20px; background: rgba(245,245,245,.66); color: #111; -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px)">
+<svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex: none"><rect x="0" y="0" width="64" height="64" rx="15" style="fill: #111312"></rect><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: #fff; stroke-width: 11; stroke-linecap: round"></path></svg>
+<div style="font-size: 11px; line-height: 1.3; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 6px"><strong>Czas na zimowe opony</strong><span style="opacity: .55">wczoraj</span></div><span style="opacity: .75">Średnie temperatury spadają poniżej 7°C.</span></div>
+</div>
+</div>
+</div>
+
+
+
+</div>
+</div></div></div>
+</div>
+</div>
+</section>
+
+<!-- Privacy -->
+<section id="prywatnosc" class="sec" data-rv="prywatnosc">
+<div class="wrap">
+<div class="rv inv" style="--i: 0; border-radius: calc(var(--rl) + 8px); padding: clamp(28px, 5cqi, 64px); color: var(--btnInk); display: flex; flex-direction: column; gap: 36px">
+<div class="rv" style="--i: 2; display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<span style="font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; opacity: .7">Prywatność</span>
+<h2 class="h" style="font-size: clamp(34px, 4.4cqi, 60px)">Twoje auto, Twoje dane.</h2>
+<p style="margin: 0; font-size: 18px; opacity: .78">Nie zakładasz konta i nie podajesz maila. Wszystko, co wpiszesz, zapisuje się tylko w Twoim telefonie.</p>
+</div>
+<div class="priv">
+<div class="rv tile" style="--i: 3; display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--rm)"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"></path><path d="M3 3l18 18"></path></svg><strong style="font-size: 17px">Bez konta i logowania</strong><span style="opacity: .72; font-size: 15px">Otwierasz i używasz. Nie ma czego zapominać ani resetować.</span></div>
+<div class="rv tile" style="--i: 4; display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--rm)"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><rect x="6" y="2.5" width="12" height="19" rx="3"></rect><rect x="9.5" y="9.5" width="5" height="4.5" rx="1"></rect><path d="M10.5 9.5V8.3a1.5 1.5 0 0 1 3 0v1.2"></path></svg><strong style="font-size: 17px">Dane zostają w telefonie</strong><span style="opacity: .72; font-size: 15px">Nie wysyłamy ich na żaden serwer. Zdjęcie auta też jest tylko u Ciebie.</span></div>
+<div class="rv tile" style="--i: 5; display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--rm)"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><path d="M12 3.5v11M8 10.5l4 4 4-4"></path><path d="M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"></path></svg><strong style="font-size: 17px">Kopia w pliku</strong><span style="opacity: .72; font-size: 15px">W ustawieniach wyeksportujesz swoje dane do pliku, kiedy chcesz.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Pro -->
+<section class="sec" data-rv="pro" style="padding-top: 0">
+<div class="wrap">
+<div class="card glow rv" style="--tint: var(--t2); --i: 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; padding: clamp(24px, 4cqi, 48px)">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: var(--accent2); color: var(--onAccent2); font-weight: 800; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Pro · wkrótce</span>
+<h2 class="h" style="font-size: clamp(28px, 3.2cqi, 44px)">Więcej aut w jednym garażu</h2>
+<p class="muted" style="margin: 0">Wersja darmowa obsługuje jedno auto i tak zostanie. W Pro dodasz kolejne – na przykład auto partnera albo rodziców.</p>
+</div>
+<div style="display: flex; gap: 10px" aria-hidden="true">
+<div class="badge" style="width: 64px; height: 64px; border-radius: 20px; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="30" height="30" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round"><path d="M4 15.5l1.6-5a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4l1.6 5"></path><rect x="3" y="15.5" width="18" height="4" rx="1.5"></rect><circle cx="7.5" cy="17.5" r=".6"></circle><circle cx="16.5" cy="17.5" r=".6"></circle></svg></div>
+<div style="width: 64px; height: 64px; border-radius: 20px; background: var(--surface2); display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="30" height="30" style="fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round"><path d="M12 6v12M6 12h12"></path></svg></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec" data-rv="faq" style="padding-top: 0">
+<div class="wrap" style="max-width: 860px">
+<h2 class="h gt rv" style="--i: 0; font-size: clamp(34px, 4.4cqi, 60px); margin-bottom: 32px">Pytania</h2>
+<div style="display: grid; gap: 12px">
+<details class="card rv" style="--i: 1; padding: 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; font-weight: 700; font-size: 17px">Czy aplikacja jest darmowa?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p class="muted" style="margin: 0; padding: 0 24px 22px">Tak. Wersja z jednym autem jest darmowa, bez limitu czasu.</p></details>
+<details class="card rv" style="--i: 2; padding: 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; font-weight: 700; font-size: 17px">Czy muszę zakładać konto?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p class="muted" style="margin: 0; padding: 0 24px 22px">Nie. Stacyjka działa od razu po instalacji i nie prosi o maila ani hasło.</p></details>
+<details class="card rv" style="--i: 3; padding: 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; font-weight: 700; font-size: 17px">Co z danymi, gdy zmienię telefon?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p class="muted" style="margin: 0; padding: 0 24px 22px">Dane są tylko w telefonie. Przed zmianą wyeksportuj je do pliku w ustawieniach aplikacji.</p></details>
+<details class="card rv" style="--i: 4; padding: 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; font-weight: 700; font-size: 17px">Jakie auta są w bazie?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p class="muted" style="margin: 0; padding: 0 24px 22px">Najpopularniejsze modele w Polsce od rocznika 2005, z generacjami, silnikami i typowymi usterkami. Baza będzie rosła. Auto spoza listy dodasz ręcznie.</p></details>
+<details class="card rv" style="--i: 5; padding: 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; font-weight: 700; font-size: 17px">Czy będzie wersja na Androida?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p class="muted" style="margin: 0; padding: 0 24px 22px">Tak, pracujemy nad nią. Pojawi się po premierze na iPhone’a.</p></details>
+</div>
+</div>
+</section>
+
+<!-- Final CTA -->
+<section class="sec end" data-rv="cta" style="padding-top: 0">
+<div class="wrap" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<h2 class="h gt rv" style="--i: 0; font-size: clamp(40px, 6cqi, 84px)">Odpal Stacyjkę.</h2>
+<p class="muted rv" style="--i: 1; margin: 0; font-size: 18px; max-width: 520px">Już wkrótce za darmo na iPhone’a. Przestań pamiętać o terminach.</p>
+<div class="rv" style="--i: 2"><p class="cta" style="margin: 0; cursor: default"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"></rect><path d="M12 6.5v5l3 2"></path></svg><span><small>Wkrótce w</small>App Store</span></p></div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer style="position: relative; z-index: 1; padding: 40px 20px 140px; border-top: 1px solid var(--line)">
+<div class="wrap foot">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px"><a href="#top" data-go="top" aria-label="Stacyjka – do góry strony" style="display: flex; align-items: center; gap: 10px; text-decoration: none"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex: none"><defs><linearGradient id="ibf" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#141416"></stop><stop offset="1" stop-color="#030304"></stop></linearGradient><linearGradient id="imf" x1="0" y1="11" x2="0" y2="47" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#DCDDE2"></stop></linearGradient><clipPath id="icf"><rect width="64" height="64" rx="14.3"></rect></clipPath></defs><g clip-path="url(#icf)"><rect width="64" height="64" fill="url(#ibf)"></rect></g><g transform="translate(32 32) scale(1.1375) translate(-32 -32)"><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: url(#imf); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: url(#imf); stroke-width: 11; stroke-linecap: round"></path></g></svg><span style="font-family: 'Unbounded', sans-serif; font-weight: 600; font-size: 16px">stacyjka</span></a><button type="button" class="totop-s" data-go="top" aria-label="Do góry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></button></div>
+<span class="muted" style="font-size: 14px">© 2026 Stacyjka</span>
+</div>
+<nav aria-label="Informacje" style="display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 15px; font-weight: 600">
+<a href="wsparcie/" style="text-decoration: none">Wsparcie</a>
+<a href="wsparcie/" style="text-decoration: none">Zgłoś problem</a>
+<a href="regulamin/" style="text-decoration: none">Regulamin</a>
+<a href="polityka-prywatnosci/" style="text-decoration: none">Polityka prywatności</a>
+<a href="mailto:kontakt@stacyjka.eu" style="text-decoration: none">kontakt@stacyjka.eu</a>
+</nav>
+<button type="button" class="totop" data-go="top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>Do góry</button>
+</div>
+</footer>
+
+<!-- Floating style dock -->
+<div class="dockwrap">
+<div class="dock" role="group" aria-label="Wygląd strony">
+<div class="swatches" id="swatches" hidden></div>
+<button type="button" class="pill" data-pill="classic" aria-pressed="true" style="font-family: var(--ft)">Klasyczny</button>
+<button type="button" class="pill" data-pill="glass" aria-pressed="false" style="font-family: var(--ft)">Glass</button>
+<button type="button" class="pill" data-pill="genz" aria-pressed="false" style="font-family: var(--ft)">Turbo</button>
+<span aria-hidden="true" style="width: 1px; height: 24px; background: var(--navOff); opacity: .35; margin: 0 2px"></span>
+<button type="button" class="rnd" data-palette aria-label="Zmień kolor" aria-expanded="false" aria-controls="swatches"><span style="width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(135deg, var(--accent) 50%, var(--accent2) 50%); box-shadow: 0 0 0 2px rgba(255,255,255,.25)"></span></button>
+<button type="button" class="rnd" data-mode aria-label="Zmień tryb">
+<svg data-mode-icon="light" viewBox="0 0 24 24" aria-hidden="true" style="display: none"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg>
+<svg data-mode-icon="dark" viewBox="0 0 24 24" aria-hidden="true" style="display: none"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"></path></svg>
+<svg data-mode-icon="system" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" style="fill: currentColor"></path></svg>
+</button>
+</div>
+</div>
+
+</div>
+
+<!-- Mobile menu: full screen, dark glass -->
+
+<div class="mnav" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+<div class="mnav-bg" aria-hidden="true"></div>
+<div class="mnav-in">
+<div class="mi" style="--i: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" data-go="top" aria-label="Stacyjka – strona główna" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #F4F4F0">
+<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" style="flex: none; border-radius: 9px; box-shadow: 0 0 0 1px rgba(255,255,255,.14)"><defs><linearGradient id="ibm" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#141416"></stop><stop offset="1" stop-color="#030304"></stop></linearGradient><linearGradient id="imm" x1="0" y1="11" x2="0" y2="47" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#DCDDE2"></stop></linearGradient><clipPath id="icm"><rect width="64" height="64" rx="14.3"></rect></clipPath></defs><g clip-path="url(#icm)"><rect width="64" height="64" fill="url(#ibm)"></rect></g><g transform="translate(32 32) scale(1.1375) translate(-32 -32)"><path d="M19.27 44.73 A18 18 0 1 1 44.73 44.73" style="fill: none; stroke: url(#imm); stroke-width: 4.5; stroke-linecap: round"></path><path transform="translate(32 32) scale(.36) translate(-32 -30)" d="M44 20 C44 14 39 10 32 10 C25 10 20 14 20 20 C20 26 25 29 32 31 C39 33 44 36 44 42 C44 48 39 52 32 52 C25 52 20 48 20 42" style="fill: none; stroke: url(#imm); stroke-width: 11; stroke-linecap: round"></path></g></svg>
+<span style="font-family: 'Unbounded', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.02em">stacyjka</span>
+</a>
+<button type="button" class="mbtn" data-menu-close aria-label="Zamknij menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<nav aria-label="Sekcje strony" style="display: flex; flex-direction: column; margin-top: 8px">
+<a href="#funkcje" class="mlink mi" data-go="funkcje" style="--i: 1"><span class="mnum">01</span><span class="mtxt">Funkcje</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+<a href="#style" class="mlink mi" data-go="style" style="--i: 2"><span class="mnum">02</span><span class="mtxt">Wygląd</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+<a href="#jak" class="mlink mi" data-go="jak" style="--i: 3"><span class="mnum">03</span><span class="mtxt">Jak to działa</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+<a href="#prywatnosc" class="mlink mi" data-go="prywatnosc" style="--i: 4"><span class="mnum">04</span><span class="mtxt">Prywatność</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+<a href="#faq" class="mlink mi" data-go="faq" style="--i: 5"><span class="mnum">05</span><span class="mtxt">Pytania</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</nav>
+<nav class="msub mi" aria-label="Informacje" style="--i: 6">
+<a href="wsparcie/">Wsparcie</a>
+<a href="wsparcie/">Zgłoś problem</a>
+<a href="regulamin/">Regulamin</a>
+<a href="polityka-prywatnosci/">Polityka prywatności</a>
+</nav>
+<div class="mi" style="--i: 7; margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
+<span style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 999px; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 82%, #fff), var(--accent)); color: var(--onAccent); font-weight: 700; font-size: 16px; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 14px 34px -12px color-mix(in srgb, var(--accent) 80%, transparent)"><span style="width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .7"></span>Wkrótce w App Store</span>
+<span style="font-size: 14px; color: rgba(244,244,240,.6)">Android – wkrótce</span>
+</div>
+</div>
+</div>
+
+</div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

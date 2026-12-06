@@ -181,6 +181,35 @@ function toVars(t) { return Object.keys(t).map(function (k) { return '--' + k + 
   }
   apply();
 
+  /* ---------- Liczniki: liczą od zera (albo od data-from) w JS – działa też w Safari na iPhonie ---------- */
+  function fmt(n, el) { return el && el.classList.contains('cnt') ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') : String(n); }
+  document.documentElement.classList.add('js-count');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
+    var to = +el.getAttribute('data-count'), from = +(el.getAttribute('data-from') || 0);
+    el.textContent = fmt(reduce ? to : from, el);
+  });
+  function runCounts(card) {
+    var i = parseFloat(card.style.getPropertyValue('--i')) || 0;
+    Array.prototype.forEach.call(card.querySelectorAll('[data-count]'), function (el) {
+      if (el.getAttribute('data-done')) return;
+      el.setAttribute('data-done', '1');
+      var to = +el.getAttribute('data-count'), from = +(el.getAttribute('data-from') || 0);
+      if (reduce || to === from) { el.textContent = fmt(to, el); return; }
+      var small = el.classList.contains('cnt');
+      var delay = small ? 450 : i * 120 + 250, dur = small ? 1700 : 1800;
+      setTimeout(function () {
+        var t0 = null;
+        var step = function (ts) {
+          if (t0 === null) t0 = ts;
+          var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 4);
+          el.textContent = fmt(Math.round(from + (to - from) * e), el);
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }, delay);
+    });
+  }
+
   /* ---------- Sekcje pojawiają się po kolei ---------- */
   var rvEls = Array.prototype.slice.call(document.querySelectorAll('[data-rv]'));
   if (reduce || !('IntersectionObserver' in window)) {
@@ -188,7 +217,7 @@ function toVars(t) { return Object.keys(t).map(function (k) { return '--' + k + 
   } else {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); if (en.target.classList.contains('fcard')) runCounts(en.target); }
       });
     }, { rootMargin: '0px 0px -10% 0px', threshold: 0.01 });
     rvEls.forEach(function (el) { io.observe(el); });
